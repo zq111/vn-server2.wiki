@@ -1,4 +1,4 @@
-localhost:9001/soso/create 建表 GET
+localhost:9001/soso/create 建表 只能运行一次 GET
 
 localhost:9001/soso/server/add 添加服务器 POST context=json
 
